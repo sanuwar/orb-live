@@ -1,6 +1,11 @@
 """CLI for M55 (Issue #362): prospective simulated monitoring of the
 frozen M52 momentum candidate.
 
+Every run after initialization processes at most ONE pending monthly
+signal (Issue #388, `src/momentum_prospective_processor.py`). New
+downloads go to `artifacts/research-momentum-prospective/`; the
+fingerprinted M52 cache folders are only read.
+
 Runs ONCE and exits -- never remains open waiting for future sessions,
 never polls continuously. Reuses M52's exact simulation code
 (`simulate_cross_sectional_momentum_portfolio` with `top_n=15`, no
@@ -26,12 +31,15 @@ import asyncio
 import hashlib
 import json
 import os
+import shutil
 import subprocess
 import sys
-from datetime import date, datetime, timezone
+import time
+from contextlib import contextmanager
+from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterator
 
 ROOT = Path(__file__).resolve().parents[1]
 if os.fspath(ROOT) not in sys.path:
@@ -39,6 +47,7 @@ if os.fspath(ROOT) not in sys.path:
 
 import scripts.research_cross_sectional_momentum as m52_cli
 import scripts.research_momentum_risk_control as m53_cli
+from src import momentum_prospective_processor as processor
 from src.cross_sectional_momentum_research import (
     BASE_COST_BPS,
     EVALUATION_END,
@@ -48,6 +57,7 @@ from src.cross_sectional_momentum_research import (
     TOP_N,
     compute_portfolio_metrics,
     month_end_signal_dates,
+    select_filing_for_signal_date,
     simulate_cross_sectional_momentum_portfolio,
 )
 from src.momentum_prospective_monitor import (
@@ -55,7 +65,6 @@ from src.momentum_prospective_monitor import (
     NY_TZ,
     RUN_STATUS_INITIALIZED_WAITING_FOR_FIRST_SIGNAL,
     RUN_STATUS_NOT_DUE,
-    RUN_STATUS_SIGNAL_DUE,
     MonitorProtocolError,
     assert_frozen_candidate_config,
     checkpoint_run_decision,
@@ -73,8 +82,13 @@ CHECKPOINT_LEDGER_PATH = ROOT / "docs" / "research" / "MOMENTUM_PROSPECTIVE_MONI
 #: reasons about uses the trusted production calendar, never a guess.
 CALENDAR_LOOKAHEAD_END_EXCLUSIVE = date(2027, 10, 1)
 
+#: Downloads made while processing checkpoints. Gitignored, and separate
+#: from the M52 cache folders, whose fingerprints are committed.
+PROSPECTIVE_CACHE_DIR = ROOT / "artifacts" / "research-momentum-prospective"
+
 SOURCE_FILES_FOR_HASHING = (
     ROOT / "src" / "momentum_prospective_monitor.py",
+    ROOT / "src" / "momentum_prospective_processor.py",
     ROOT / "scripts" / "monitor_momentum_prospective.py",
 )
 
@@ -135,6 +149,141 @@ def _strategy_enabled_check() -> dict[str, Any]:
     config = yaml.safe_load(config_path.read_text(encoding="utf-8"))
     enabled = config.get("strategy", {}).get("enabled")
     return {"ok": enabled is False, "strategy_enabled": enabled}
+
+
+def _source_files_committed() -> bool:
+    paths = [p.relative_to(ROOT).as_posix() for p in (*SOURCE_FILES_FOR_HASHING, *m52_cli.SOURCE_FILES_FOR_HASHING)]
+    out = subprocess.run(["git", "status", "--porcelain", "--", *paths], cwd=ROOT, capture_output=True, text=True, timeout=30, check=True)
+    return out.stdout.strip() == ""
+
+
+@contextmanager
+def _prospective_reference_cache() -> Iterator[None]:
+    """Points M52's SEC and OpenFIGI loaders at a copy of their caches
+    under PROSPECTIVE_CACHE_DIR, so a new download never adds a file to a
+    fingerprinted M52 folder."""
+    originals = {name: getattr(m52_cli, name) for name in ("SEC_CACHE_DIR", "OPENFIGI_CACHE_DIR")}
+    try:
+        for name, frozen in originals.items():
+            target = PROSPECTIVE_CACHE_DIR / frozen.name
+            target.mkdir(parents=True, exist_ok=True)
+            for entry in frozen.glob("*.json"):
+                if not (target / entry.name).exists():
+                    shutil.copy2(entry, target / entry.name)
+            setattr(m52_cli, name, target)
+        yield
+    finally:
+        for name, frozen in originals.items():
+            setattr(m52_cli, name, frozen)
+
+
+async def _load_daily_bars(symbols: list[str], *, signal_date: date, execution_date: date, fetch_missing: bool) -> dict[str, Any]:
+    """The full window for every symbol, retrieved for this signal, so one
+    checkpoint never mixes two split/dividend adjustment bases. Nothing
+    after the execution date is returned."""
+    if fetch_missing:
+        credentials = m52_cli._credentials_from_environment()
+        inner: Any = m52_cli.UrllibMarketDataHttpClient(timeout_seconds=8.0)
+    else:
+        credentials = m52_cli.AlpacaCredentials(api_key_id="cache-only", api_secret_key="cache-only")
+
+        class _RaiseOnCacheMiss:
+            async def get(self, url: str, *, headers: Any, params: Any) -> Any:  # noqa: ANN001
+                raise MonitorCLIError(f"CACHE_MISS_IN_CACHE_ONLY_MODE: {url}. Rerun with --fetch-missing to retrieve it.")
+
+        inner = _RaiseOnCacheMiss()
+    transport = m52_cli.CachingHttpClient(inner, cache_dir=PROSPECTIVE_CACHE_DIR / "bars" / signal_date.isoformat())
+
+    series_by_symbol: dict[str, Any] = {}
+    for i, symbol in enumerate(symbols):
+        for attempt in range(m52_cli.ALPACA_RATE_LIMIT_MAX_RETRIES):
+            try:
+                bars, _ = await m52_cli.m48_cli.fetch_daily_bars(
+                    transport, credentials=credentials, symbol=symbol, start=m52_cli.WARMUP_TARGET_START,
+                    end_exclusive=execution_date + timedelta(days=1), now=lambda: datetime.now(timezone.utc),
+                    feed=m52_cli.ALPACA_FEED,
+                )
+                break
+            except m52_cli.MarketDataProviderError as exc:
+                if "status 429" not in str(exc) or attempt == m52_cli.ALPACA_RATE_LIMIT_MAX_RETRIES - 1:
+                    raise
+                time.sleep(m52_cli.ALPACA_RATE_LIMIT_BASE_DELAY_SECONDS * (2 ** attempt))
+        bars = [b for b in bars if b.trading_date <= execution_date]
+        if bars:
+            series_by_symbol[symbol] = m52_cli.daily_series_from_bars(bars)
+        if (i + 1) % 100 == 0 or i + 1 == len(symbols):
+            print(f"[M55 daily bars] {i + 1}/{len(symbols)} symbols")
+    return series_by_symbol
+
+
+async def _load_prospective_inputs(
+    *, state: processor.ProcessorState, signal_dates: tuple[date, ...], fetch_missing: bool,
+) -> dict[str, Any]:
+    with _prospective_reference_cache():
+        filings = await m52_cli.fetch_iwb_nport_filings(fetch_missing=fetch_missing, search_end=state.signal_date)
+        selected: dict[str, Any] = {}
+        for signal_date in signal_dates:
+            filing = select_filing_for_signal_date(filings, signal_date=signal_date)
+            if filing is None:
+                raise processor.ProcessorError(f"no public N-PORT filing available for signal {signal_date}")
+            selected[filing.accession] = filing
+        snapshots = await m52_cli.build_all_universe_snapshots(tuple(selected.values()), fetch_missing=fetch_missing)
+    symbols = sorted({t for s in snapshots for t in s.resolved_tickers} | {"SPY"})
+    series_by_symbol = await _load_daily_bars(
+        symbols, signal_date=state.signal_date, execution_date=state.execution_date, fetch_missing=fetch_missing,
+    )
+    return {"filings": filings, "snapshots": snapshots, "series_by_symbol": series_by_symbol}
+
+
+async def process_pending_checkpoint(
+    ledger: list[dict[str, Any]], *, now_utc: datetime, master_dates: tuple[date, ...],
+    fetch_missing: bool, dry_run: bool, acknowledged_missing_prices: frozenset[str],
+) -> int:
+    """Processes the one pending signal. Loads no data unless it is
+    executable; writes nothing on any refusal."""
+    try:
+        state = processor.evaluate_state(ledger=ledger, now_utc=now_utc, master_dates=master_dates)
+        print(f"State: {state.state} (signal {state.signal_date}, execution {state.execution_date}, latest completed session {state.latest_completed_session})")
+        if state.state != processor.STATE_EXECUTABLE:
+            print("Nothing to process -- no data read, no checkpoint written.")
+            return 0
+
+        safety = {"strategy_enabled": _strategy_enabled_check(), "no_broker_call_path": _no_broker_call_path_check()}
+        committed = _source_files_committed()
+        if not dry_run and not committed:
+            raise processor.ProcessorError("source files have uncommitted changes -- commit them first, or use --dry-run")
+
+        freeze_date = processor.validate_ledger(ledger, master_dates=master_dates)
+        inputs = await _load_prospective_inputs(
+            state=state, fetch_missing=fetch_missing,
+            signal_dates=processor.pending_signal_dates(ledger, freeze_date=freeze_date, master_dates=master_dates),
+        )
+        checkpoint = processor.build_checkpoint(
+            ledger=ledger, now_utc=now_utc, master_dates=master_dates, filings_searched_through=state.signal_date,
+            safety=safety, acknowledged_missing_prices=acknowledged_missing_prices,
+            provenance={
+                "generation_git_head_sha": _git_head_sha(),
+                "generation_source_file_sha256": {**_source_file_hashes(), **m52_cli._source_file_hashes()},
+                "generation_source_files_committed": committed,
+            },
+            **inputs,
+        )
+        print(
+            f"Timeliness: {checkpoint['timeliness']['label']}; trend filter active: {checkpoint['spy_trend_filter_state']}; "
+            f"eligible: {checkpoint['eligible_universe_count']}; "
+            f"universe symbols without a signal-date bar: {len(checkpoint['universe_symbols_without_signal_bar'])}"
+        )
+        print(f"Selected: {checkpoint['selected_symbols']}")
+        print(f"Equity base/stress: {checkpoint['base_ledger']['equity']} / {checkpoint['stress_ledger']['equity']}")
+        if dry_run:
+            print("--dry-run: checkpoint ledger not modified.")
+            return 0
+        processor.append_checkpoint(CHECKPOINT_LEDGER_PATH, checkpoint)
+    except processor.ProcessorError as exc:
+        print(f"REFUSED: {exc}")
+        return 1
+    print(f"Checkpoint {checkpoint['checkpoint_index']} appended to {CHECKPOINT_LEDGER_PATH}")
+    return 0
 
 
 async def run_initialization_gate(
@@ -222,6 +371,11 @@ async def run_initialization_gate(
 async def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--fetch-missing", action="store_true", help="Allow retrieving genuinely new data (a refreshed SEC filing list; new Alpaca bars once a signal is actually due). Default: cache-only.")
+    parser.add_argument("--dry-run", action="store_true", help="Compute the pending checkpoint and print a summary without changing the ledger.")
+    parser.add_argument(
+        "--acknowledge-missing-price", action="append", default=[], metavar="SYMBOL:YYYY-MM-DD",
+        help="Confirm that a held or selected symbol really has no bar on that execution date (repeatable; recorded in the checkpoint).",
+    )
     args = parser.parse_args(argv)
 
     now_utc = datetime.now(timezone.utc)
@@ -244,14 +398,15 @@ async def main(argv: list[str] | None = None) -> int:
 
     master_dates = tuple(m52_cli._all_research_calendar_sessions(m52_cli.WARMUP_TARGET_START, CALENDAR_LOOKAHEAD_END_EXCLUSIVE))
 
-    last_processed_signal_date = None
-    for cp in existing_ledger:
-        if cp.get("checkpoint_type") == "SIGNAL" and cp.get("signal_date"):
-            last_processed_signal_date = date.fromisoformat(cp["signal_date"])
+    if not is_first_run:
+        return await process_pending_checkpoint(
+            existing_ledger, now_utc=now_utc, master_dates=master_dates, fetch_missing=args.fetch_missing,
+            dry_run=args.dry_run, acknowledged_missing_prices=frozenset(args.acknowledge_missing_price),
+        )
 
     decision = checkpoint_run_decision(
         now_utc=now_utc, freeze_date_ny=freeze_date_ny, master_dates=master_dates,
-        last_processed_signal_date=last_processed_signal_date,
+        last_processed_signal_date=None,
     )
     print(f"Run decision: {json.dumps(decision, indent=2)}")
 
@@ -259,15 +414,10 @@ async def main(argv: list[str] | None = None) -> int:
         print("NOT_DUE -- nothing to process, exiting without writing a checkpoint.")
         return 0
 
-    if decision["status"] == RUN_STATUS_SIGNAL_DUE and not is_first_run:
-        print("A signal is due but this is not the initialization run -- future-checkpoint processing is documented, not implemented in this M55 initialization pass. Exiting without writing a checkpoint.")
-        return 0
-
-    if not is_first_run:
-        print(f"Status {decision['status']} on a non-first run with no new signal to process -- exiting without writing a checkpoint.")
-        return 0
-
     # First run: build the INITIALIZATION checkpoint.
+    if args.dry_run:
+        print("--dry-run is only for checkpoint processing; the ledger is empty. Exiting.")
+        return 0
     print("Fetching current IWB N-PORT-P filing list (cheap SEC EDGAR search; extends the cache, never re-resolves holdings for a filing outside M52's own evaluation window)...")
     today_ny = to_ny_date(now_utc)
     filings = await m52_cli.fetch_iwb_nport_filings(fetch_missing=args.fetch_missing, search_end=today_ny)

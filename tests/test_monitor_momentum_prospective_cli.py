@@ -50,7 +50,11 @@ def test_strategy_enabled_check_reads_false_from_actual_config():
 def test_source_file_hashes_match_actual_files_on_disk():
     import hashlib
     hashes = cli._source_file_hashes()
-    assert set(hashes) == {"src/momentum_prospective_monitor.py", "scripts/monitor_momentum_prospective.py"}
+    assert set(hashes) == {
+        "src/momentum_prospective_monitor.py",
+        "src/momentum_prospective_processor.py",
+        "scripts/monitor_momentum_prospective.py",
+    }
     for rel_path, sha in hashes.items():
         assert sha == hashlib.sha256((cli.ROOT / rel_path).read_bytes()).hexdigest()
 
