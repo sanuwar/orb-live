@@ -147,3 +147,7 @@ artifacts/research-cross-sectional-momentum/
 # (Issue #358). Reuses the M52 caches above directly; this only holds
 # M53's own results JSON. Same never-committed convention.
 artifacts/research-momentum-risk-control/
+
+# Research tooling: M55 prospective checkpoint processing (Issue #388).
+# New downloads only; the M52 cache folders above stay unchanged.
+artifacts/research-momentum-prospective/
