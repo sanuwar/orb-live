@@ -24,6 +24,10 @@ Independent of licensing, `docs/research/ORB_UNTOUCHED_2019_2020_VALIDATION_FEAS
 | OpenFIGI | **Permitted (MIT license + explicit FAQ redistribution statement, both confirmed live)** | **Permitted (same confirmation)** |
 | Alpaca (SIP/IEX bars) | **Not permitted absent separate written permission or an applicable governing agreement (confirmed via official redistribution page)** | **Unresolved — do not assume either permission or prohibition; pending human/legal review** |
 
+## Owner's decision on derived totals (2027-01-01)
+
+The repository owner decided to publish portfolio-level totals computed from Alpaca data, such as equity, drawdown, costs and trade counts. **Publishing totals is the owner's decision. Alpaca has not confirmed that it is permitted**, and no legal review has been done, so the "Unresolved" entries above still stand. Per-stock prices, trades and positions are not to be published.
+
 ## What this matrix does not authorize
 
 This matrix does not itself license, publish, upload, or redistribute any data. No account was created or logged into, no market-data endpoint was called, and no bulk download was attempted while producing it. The Alpaca row's confirmed raw-data prohibition and unresolved derived-data status are, on their own, sufficient to block any "Alpaca-derived data is shareable" claim in `REPRODUCIBILITY_AND_ARCHIVE_BLUEPRINT.md` — that document is corrected in this same pass so it no longer calls Alpaca-derived committed scalars unconditionally shareable.
