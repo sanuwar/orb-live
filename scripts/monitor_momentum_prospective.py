@@ -18,11 +18,15 @@ sessions since M52's original fetch window closed. No Alpaca account,
 position, order, balance, or portfolio endpoint is ever called --
 market-data-only, matching Issue #362's data rules exactly.
 
-Checkpoint ledger: `docs/research/MOMENTUM_PROSPECTIVE_MONITOR_M55_CHECKPOINTS.json`,
-an append-only, hash-chained JSON array (see
+Checkpoint ledger: an append-only, hash-chained JSON array (see
 `src/momentum_prospective_monitor.py` for the chain primitives). A
 checkpoint already present is NEVER rewritten; a rerun against the
 same completed data is idempotent and appends nothing.
+
+Signal checkpoints hold vendor prices, so the full ledger is kept outside
+this repository and named with `--ledger-path` (protocol amendment 2).
+`docs/research/MOMENTUM_PROSPECTIVE_MONITOR_M55_CHECKPOINTS.json` holds
+the initialization checkpoint only.
 """
 from __future__ import annotations
 
@@ -121,10 +125,11 @@ def _json_default(value: Any) -> Any:
     return str(value)
 
 
-def _load_checkpoint_ledger() -> list[dict[str, Any]]:
-    if not CHECKPOINT_LEDGER_PATH.exists():
+def _load_checkpoint_ledger(path: Path | None = None) -> list[dict[str, Any]]:
+    path = path or CHECKPOINT_LEDGER_PATH
+    if not path.exists():
         return []
-    return json.loads(CHECKPOINT_LEDGER_PATH.read_text(encoding="utf-8"))
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def _no_broker_call_path_check() -> dict[str, Any]:
@@ -238,6 +243,7 @@ async def _load_prospective_inputs(
 async def process_pending_checkpoint(
     ledger: list[dict[str, Any]], *, now_utc: datetime, master_dates: tuple[date, ...],
     fetch_missing: bool, dry_run: bool, acknowledged_missing_prices: frozenset[str],
+    ledger_path: Path | None = None,
 ) -> int:
     """Processes the one pending signal. Loads no data unless it is
     executable; writes nothing on any refusal."""
@@ -247,6 +253,12 @@ async def process_pending_checkpoint(
         if state.state != processor.STATE_EXECUTABLE:
             print("Nothing to process -- no data read, no checkpoint written.")
             return 0
+
+        ledger_path = (ledger_path or CHECKPOINT_LEDGER_PATH).resolve()
+        if not dry_run and ROOT in ledger_path.parents:
+            raise processor.ProcessorError(
+                "signal checkpoints hold vendor prices -- pass --ledger-path with the full ledger outside this repository"
+            )
 
         safety = {"strategy_enabled": _strategy_enabled_check(), "no_broker_call_path": _no_broker_call_path_check()}
         committed = _source_files_committed()
@@ -278,11 +290,11 @@ async def process_pending_checkpoint(
         if dry_run:
             print("--dry-run: checkpoint ledger not modified.")
             return 0
-        processor.append_checkpoint(CHECKPOINT_LEDGER_PATH, checkpoint)
+        processor.append_checkpoint(ledger_path, checkpoint)
     except processor.ProcessorError as exc:
         print(f"REFUSED: {exc}")
         return 1
-    print(f"Checkpoint {checkpoint['checkpoint_index']} appended to {CHECKPOINT_LEDGER_PATH}")
+    print(f"Checkpoint {checkpoint['checkpoint_index']} appended to {ledger_path}")
     return 0
 
 
@@ -376,14 +388,21 @@ async def main(argv: list[str] | None = None) -> int:
         "--acknowledge-missing-price", action="append", default=[], metavar="SYMBOL:YYYY-MM-DD",
         help="Confirm that a held or selected symbol really has no bar on that execution date (repeatable; recorded in the checkpoint).",
     )
+    parser.add_argument("--ledger-path", help="The full checkpoint ledger, outside this repository (protocol amendment 2).")
     args = parser.parse_args(argv)
 
+    ledger_path = Path(args.ledger_path).resolve() if args.ledger_path else None
+    if ledger_path is not None and not ledger_path.is_file():
+        raise MonitorCLIError("--ledger-path is not an existing file -- refusing to start a new ledger there")
+
     now_utc = datetime.now(timezone.utc)
-    existing_ledger = _load_checkpoint_ledger()
+    existing_ledger = _load_checkpoint_ledger(ledger_path)
     if not validate_hash_chain(existing_ledger):
         raise MonitorCLIError("existing checkpoint ledger fails hash-chain validation -- refusing to append, investigate before proceeding")
 
     is_first_run = len(existing_ledger) == 0
+    if is_first_run and ledger_path is not None:
+        raise MonitorCLIError("the ledger named by --ledger-path is empty -- refusing to initialize over it")
     if is_first_run:
         freeze_sha = _git_head_sha()
         freeze_commit_utc = _git_commit_timestamp_utc(freeze_sha)
@@ -402,6 +421,7 @@ async def main(argv: list[str] | None = None) -> int:
         return await process_pending_checkpoint(
             existing_ledger, now_utc=now_utc, master_dates=master_dates, fetch_missing=args.fetch_missing,
             dry_run=args.dry_run, acknowledged_missing_prices=frozenset(args.acknowledge_missing_price),
+            ledger_path=ledger_path,
         )
 
     decision = checkpoint_run_decision(
