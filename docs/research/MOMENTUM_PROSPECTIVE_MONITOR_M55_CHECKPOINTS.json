@@ -99,5 +99,2779 @@
       "transaction_count": 0
     },
     "total_filings_known": 27
+  },
+  {
+    "base_ledger": {
+      "blocked_intents": [],
+      "cash": "1662.648405",
+      "cumulative_costs": "14.161595",
+      "cumulative_realized_pnl": "0",
+      "equity": "29851.358405",
+      "gross_exposure_pct": "0.9443024205986715799508354065",
+      "max_drawdown_pct": "0.004954719833333333333333333333",
+      "positions": {
+        "AAOI": {
+          "avg_cost_basis": "104.502225",
+          "mark_price": "103.39",
+          "market_value": "1964.41",
+          "quantity": 19,
+          "unrealized_pnl": "-21.132275"
+        },
+        "ARWR": {
+          "avg_cost_basis": "81.180570",
+          "mark_price": "82.74",
+          "market_value": "1985.76",
+          "quantity": 24,
+          "unrealized_pnl": "37.426320"
+        },
+        "BE": {
+          "avg_cost_basis": "203.60175",
+          "mark_price": "213.63",
+          "market_value": "1922.67",
+          "quantity": 9,
+          "unrealized_pnl": "90.25425"
+        },
+        "CIEN": {
+          "avg_cost_basis": "377.078445",
+          "mark_price": "360.33",
+          "market_value": "1801.65",
+          "quantity": 5,
+          "unrealized_pnl": "-83.742225"
+        },
+        "DOCN": {
+          "avg_cost_basis": "108.764355",
+          "mark_price": "108.92",
+          "market_value": "1960.56",
+          "quantity": 18,
+          "unrealized_pnl": "2.801610"
+        },
+        "FORM": {
+          "avg_cost_basis": "99.319635",
+          "mark_price": "95.41",
+          "market_value": "1908.20",
+          "quantity": 20,
+          "unrealized_pnl": "-78.192700"
+        },
+        "INTC": {
+          "avg_cost_basis": "86.883420",
+          "mark_price": "88.97",
+          "market_value": "2046.31",
+          "quantity": 23,
+          "unrealized_pnl": "47.991340"
+        },
+        "LITE": {
+          "avg_cost_basis": "901.490520",
+          "mark_price": "868.95",
+          "market_value": "1737.90",
+          "quantity": 2,
+          "unrealized_pnl": "-65.081040"
+        },
+        "MU": {
+          "avg_cost_basis": "941.260395",
+          "mark_price": "933.11",
+          "market_value": "1866.22",
+          "quantity": 2,
+          "unrealized_pnl": "-16.300790"
+        },
+        "RVMD": {
+          "avg_cost_basis": "204.742320",
+          "mark_price": "209.87",
+          "market_value": "1888.83",
+          "quantity": 9,
+          "unrealized_pnl": "46.149120"
+        },
+        "SNDK": {
+          "avg_cost_basis": "190.845375",
+          "mark_price": "192.11",
+          "market_value": "1921.10",
+          "quantity": 10,
+          "unrealized_pnl": "12.646250"
+        },
+        "TER": {
+          "avg_cost_basis": "341.120475",
+          "mark_price": "335.12",
+          "market_value": "1675.60",
+          "quantity": 5,
+          "unrealized_pnl": "-30.002375"
+        },
+        "VIAV": {
+          "avg_cost_basis": "35.667825",
+          "mark_price": "34.81",
+          "market_value": "1949.36",
+          "quantity": 56,
+          "unrealized_pnl": "-48.038200"
+        },
+        "VICR": {
+          "avg_cost_basis": "183.19155",
+          "mark_price": "175.99",
+          "market_value": "1759.90",
+          "quantity": 10,
+          "unrealized_pnl": "-72.01550"
+        },
+        "WDC": {
+          "avg_cost_basis": "442.911345",
+          "mark_price": "450.06",
+          "market_value": "1800.24",
+          "quantity": 4,
+          "unrealized_pnl": "28.594620"
+        }
+      },
+      "transaction_count": 15,
+      "transactions": [
+        {
+          "cost": "0.992275",
+          "notional": "1984.55",
+          "price": "104.45",
+          "quantity": 19,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "AAOI"
+        },
+        {
+          "cost": "0.973680",
+          "notional": "1947.36",
+          "price": "81.14",
+          "quantity": 24,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "ARWR"
+        },
+        {
+          "cost": "0.91575",
+          "notional": "1831.5",
+          "price": "203.5",
+          "quantity": 9,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "BE"
+        },
+        {
+          "cost": "0.942225",
+          "notional": "1884.45",
+          "price": "376.89",
+          "quantity": 5,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "CIEN"
+        },
+        {
+          "cost": "0.978390",
+          "notional": "1956.78",
+          "price": "108.71",
+          "quantity": 18,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "DOCN"
+        },
+        {
+          "cost": "0.992700",
+          "notional": "1985.40",
+          "price": "99.27",
+          "quantity": 20,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "FORM"
+        },
+        {
+          "cost": "0.998660",
+          "notional": "1997.32",
+          "price": "86.84",
+          "quantity": 23,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "INTC"
+        },
+        {
+          "cost": "0.901040",
+          "notional": "1802.08",
+          "price": "901.04",
+          "quantity": 2,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "LITE"
+        },
+        {
+          "cost": "0.940790",
+          "notional": "1881.58",
+          "price": "940.79",
+          "quantity": 2,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "MU"
+        },
+        {
+          "cost": "0.920880",
+          "notional": "1841.76",
+          "price": "204.64",
+          "quantity": 9,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "RVMD"
+        },
+        {
+          "cost": "0.953750",
+          "notional": "1907.50",
+          "price": "190.75",
+          "quantity": 10,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "SNDK"
+        },
+        {
+          "cost": "0.852375",
+          "notional": "1704.75",
+          "price": "340.95",
+          "quantity": 5,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "TER"
+        },
+        {
+          "cost": "0.998200",
+          "notional": "1996.40",
+          "price": "35.65",
+          "quantity": 56,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "VIAV"
+        },
+        {
+          "cost": "0.91550",
+          "notional": "1831.0",
+          "price": "183.1",
+          "quantity": 10,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "VICR"
+        },
+        {
+          "cost": "0.885380",
+          "notional": "1770.76",
+          "price": "442.69",
+          "quantity": 4,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "WDC"
+        }
+      ],
+      "unrealized_pnl": "-148.641595"
+    },
+    "blocked_intents": [],
+    "checkpoint_index": 1,
+    "checkpoint_sha256": "69a8bfdfc4fb079b8063273cad36aef21596b35688bc8d1060c203da038911b5",
+    "checkpoint_type": "SIGNAL",
+    "eligible_universe_count": 679,
+    "execution_date": "2026-09-01",
+    "filing": {
+      "accession": "0001004726-26-007016",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1100663/000100472626007016/primary_doc.xml",
+      "file_date": "2026-08-24",
+      "holdings_count": 947,
+      "normalized_holdings_sha256": "c841124b8e0aa7eba175d94f2c4f5d9b575ca76a7512df63ed7d49785c2d15f3",
+      "period_ending": "2026-06-30",
+      "raw_holdings_sha256": "63ad4a78d5b5910fa4b80f19845b7c10370a97ff26c92f565b01045737aacea3",
+      "resolved_count": 810,
+      "unresolved_count": 137
+    },
+    "filings_searched_through": "2026-08-31",
+    "frozen_config": {
+      "base_cost_bps": "0.0005",
+      "starting_capital": "30000",
+      "stress_cost_bps": "0.0010",
+      "top_n": 15,
+      "vol_target_annualized": null
+    },
+    "generation_git_head_sha": "20b6f1292f74263c0aa102170251288ff951eff7",
+    "generation_source_file_sha256": {
+      "scripts/monitor_momentum_prospective.py": "49f804046badebbe99d4267df9606b183a0b68fddf9d1b547059743f92cfbd04",
+      "scripts/research_cross_sectional_momentum.py": "ee5276b67febba75792faf4a7a72d05720145bce25ac9a512017d7f7b724a187",
+      "src/cross_sectional_momentum_research.py": "cde0af38c8c3c91b5a2b33d51449b67a03129d0f8bcf59630056194cbd1ce352",
+      "src/momentum_prospective_monitor.py": "bb95db3d813fa971f79e5be863be1dc3805cb2b5f5c605dc0aa94dbe2d744d32",
+      "src/momentum_prospective_processor.py": "00d5d9dd89b3440ddae71664e34e45449cc2b0870a37296ac6f1d019363ecc2d"
+    },
+    "generation_source_files_committed": true,
+    "input_data_sha256": "0a320883791ce0e3b1c5534cbd0744defcf5e1663431653820018b46d23c9da6",
+    "integrity": {
+      "acknowledged_missing_prices": [],
+      "prior_chain_valid": true,
+      "quantity_restatements": [],
+      "reconciled": true,
+      "replay_matches_recorded_decisions": true,
+      "safety": {
+        "no_broker_call_path": {
+          "forbidden_pattern_hits": [],
+          "ok": true
+        },
+        "strategy_enabled": {
+          "ok": true,
+          "strategy_enabled": false
+        }
+      }
+    },
+    "latest_completed_regular_session": "2026-12-30",
+    "previous_checkpoint_sha256": "6c044d546095c14a4f15375eea1afcef7c9b79df0896f05165df93f654b82d39",
+    "processing_cutoff_ny_date": "2026-12-31",
+    "processing_cutoff_utc": "2026-12-31T20:01:43.554102+00:00",
+    "protocol_freeze_commit_sha": "aab1cd3be7e1e21d3b1003cd3dcc1578605361d1",
+    "selected_ranks": [
+      {
+        "rank": 1,
+        "symbol": "SNDK"
+      },
+      {
+        "rank": 2,
+        "symbol": "MU"
+      },
+      {
+        "rank": 3,
+        "symbol": "WDC"
+      },
+      {
+        "rank": 4,
+        "symbol": "LITE"
+      },
+      {
+        "rank": 5,
+        "symbol": "RVMD"
+      },
+      {
+        "rank": 6,
+        "symbol": "VICR"
+      },
+      {
+        "rank": 7,
+        "symbol": "CIEN"
+      },
+      {
+        "rank": 8,
+        "symbol": "ARWR"
+      },
+      {
+        "rank": 9,
+        "symbol": "BE"
+      },
+      {
+        "rank": 10,
+        "symbol": "AAOI"
+      },
+      {
+        "rank": 11,
+        "symbol": "INTC"
+      },
+      {
+        "rank": 12,
+        "symbol": "FORM"
+      },
+      {
+        "rank": 13,
+        "symbol": "DOCN"
+      },
+      {
+        "rank": 14,
+        "symbol": "VIAV"
+      },
+      {
+        "rank": 15,
+        "symbol": "TER"
+      }
+    ],
+    "selected_symbols": [
+      "SNDK",
+      "MU",
+      "WDC",
+      "LITE",
+      "RVMD",
+      "VICR",
+      "CIEN",
+      "ARWR",
+      "BE",
+      "AAOI",
+      "INTC",
+      "FORM",
+      "DOCN",
+      "VIAV",
+      "TER"
+    ],
+    "signal_date": "2026-08-31",
+    "spy_trend_filter_state": true,
+    "status": "SIGNAL_RECORDED",
+    "stress_ledger": {
+      "blocked_intents": [],
+      "cash": "1648.486810",
+      "cumulative_costs": "28.323190",
+      "cumulative_realized_pnl": "0",
+      "equity": "29837.196810",
+      "gross_exposure_pct": "0.9447506137893119323497199535",
+      "max_drawdown_pct": "0.005426773",
+      "positions": {
+        "AAOI": {
+          "avg_cost_basis": "104.554450",
+          "mark_price": "103.39",
+          "market_value": "1964.41",
+          "quantity": 19,
+          "unrealized_pnl": "-22.124550"
+        },
+        "ARWR": {
+          "avg_cost_basis": "81.221140",
+          "mark_price": "82.74",
+          "market_value": "1985.76",
+          "quantity": 24,
+          "unrealized_pnl": "36.452640"
+        },
+        "BE": {
+          "avg_cost_basis": "203.70350",
+          "mark_price": "213.63",
+          "market_value": "1922.67",
+          "quantity": 9,
+          "unrealized_pnl": "89.33850"
+        },
+        "CIEN": {
+          "avg_cost_basis": "377.266890",
+          "mark_price": "360.33",
+          "market_value": "1801.65",
+          "quantity": 5,
+          "unrealized_pnl": "-84.684450"
+        },
+        "DOCN": {
+          "avg_cost_basis": "108.818710",
+          "mark_price": "108.92",
+          "market_value": "1960.56",
+          "quantity": 18,
+          "unrealized_pnl": "1.823220"
+        },
+        "FORM": {
+          "avg_cost_basis": "99.369270",
+          "mark_price": "95.41",
+          "market_value": "1908.20",
+          "quantity": 20,
+          "unrealized_pnl": "-79.185400"
+        },
+        "INTC": {
+          "avg_cost_basis": "86.926840",
+          "mark_price": "88.97",
+          "market_value": "2046.31",
+          "quantity": 23,
+          "unrealized_pnl": "46.992680"
+        },
+        "LITE": {
+          "avg_cost_basis": "901.941040",
+          "mark_price": "868.95",
+          "market_value": "1737.90",
+          "quantity": 2,
+          "unrealized_pnl": "-65.982080"
+        },
+        "MU": {
+          "avg_cost_basis": "941.730790",
+          "mark_price": "933.11",
+          "market_value": "1866.22",
+          "quantity": 2,
+          "unrealized_pnl": "-17.241580"
+        },
+        "RVMD": {
+          "avg_cost_basis": "204.844640",
+          "mark_price": "209.87",
+          "market_value": "1888.83",
+          "quantity": 9,
+          "unrealized_pnl": "45.228240"
+        },
+        "SNDK": {
+          "avg_cost_basis": "190.940750",
+          "mark_price": "192.11",
+          "market_value": "1921.10",
+          "quantity": 10,
+          "unrealized_pnl": "11.692500"
+        },
+        "TER": {
+          "avg_cost_basis": "341.290950",
+          "mark_price": "335.12",
+          "market_value": "1675.60",
+          "quantity": 5,
+          "unrealized_pnl": "-30.854750"
+        },
+        "VIAV": {
+          "avg_cost_basis": "35.685650",
+          "mark_price": "34.81",
+          "market_value": "1949.36",
+          "quantity": 56,
+          "unrealized_pnl": "-49.036400"
+        },
+        "VICR": {
+          "avg_cost_basis": "183.28310",
+          "mark_price": "175.99",
+          "market_value": "1759.90",
+          "quantity": 10,
+          "unrealized_pnl": "-72.93100"
+        },
+        "WDC": {
+          "avg_cost_basis": "443.132690",
+          "mark_price": "450.06",
+          "market_value": "1800.24",
+          "quantity": 4,
+          "unrealized_pnl": "27.709240"
+        }
+      },
+      "transaction_count": 15,
+      "transactions": [
+        {
+          "cost": "1.984550",
+          "notional": "1984.55",
+          "price": "104.45",
+          "quantity": 19,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "AAOI"
+        },
+        {
+          "cost": "1.947360",
+          "notional": "1947.36",
+          "price": "81.14",
+          "quantity": 24,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "ARWR"
+        },
+        {
+          "cost": "1.83150",
+          "notional": "1831.5",
+          "price": "203.5",
+          "quantity": 9,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "BE"
+        },
+        {
+          "cost": "1.884450",
+          "notional": "1884.45",
+          "price": "376.89",
+          "quantity": 5,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "CIEN"
+        },
+        {
+          "cost": "1.956780",
+          "notional": "1956.78",
+          "price": "108.71",
+          "quantity": 18,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "DOCN"
+        },
+        {
+          "cost": "1.985400",
+          "notional": "1985.40",
+          "price": "99.27",
+          "quantity": 20,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "FORM"
+        },
+        {
+          "cost": "1.997320",
+          "notional": "1997.32",
+          "price": "86.84",
+          "quantity": 23,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "INTC"
+        },
+        {
+          "cost": "1.802080",
+          "notional": "1802.08",
+          "price": "901.04",
+          "quantity": 2,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "LITE"
+        },
+        {
+          "cost": "1.881580",
+          "notional": "1881.58",
+          "price": "940.79",
+          "quantity": 2,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "MU"
+        },
+        {
+          "cost": "1.841760",
+          "notional": "1841.76",
+          "price": "204.64",
+          "quantity": 9,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "RVMD"
+        },
+        {
+          "cost": "1.907500",
+          "notional": "1907.50",
+          "price": "190.75",
+          "quantity": 10,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "SNDK"
+        },
+        {
+          "cost": "1.704750",
+          "notional": "1704.75",
+          "price": "340.95",
+          "quantity": 5,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "TER"
+        },
+        {
+          "cost": "1.996400",
+          "notional": "1996.40",
+          "price": "35.65",
+          "quantity": 56,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "VIAV"
+        },
+        {
+          "cost": "1.83100",
+          "notional": "1831.0",
+          "price": "183.1",
+          "quantity": 10,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "VICR"
+        },
+        {
+          "cost": "1.770760",
+          "notional": "1770.76",
+          "price": "442.69",
+          "quantity": 4,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "WDC"
+        }
+      ],
+      "unrealized_pnl": "-162.803190"
+    },
+    "timeliness": {
+      "completed_sessions_after_execution": 83,
+      "label": "RECONSTRUCTED_LATE"
+    },
+    "universe_symbols_without_signal_bar": []
+  },
+  {
+    "base_ledger": {
+      "blocked_intents": [],
+      "cash": "2095.709945",
+      "cumulative_costs": "24.220055",
+      "cumulative_realized_pnl": "1343.026295",
+      "equity": "35723.169945",
+      "gross_exposure_pct": "0.9413347150259456069107811087",
+      "max_drawdown_pct": "0.09163591837094682377003538137",
+      "positions": {
+        "AAOI": {
+          "avg_cost_basis": "103.670505",
+          "mark_price": "107.32",
+          "market_value": "2468.36",
+          "quantity": 23,
+          "unrealized_pnl": "83.938385"
+        },
+        "AMD": {
+          "avg_cost_basis": "613.00635",
+          "mark_price": "615.73",
+          "market_value": "1847.19",
+          "quantity": 3,
+          "unrealized_pnl": "8.17095"
+        },
+        "BE": {
+          "avg_cost_basis": "203.60175",
+          "mark_price": "277.58",
+          "market_value": "2220.64",
+          "quantity": 8,
+          "unrealized_pnl": "591.82600"
+        },
+        "DELL": {
+          "avg_cost_basis": "540.520125",
+          "mark_price": "540.99",
+          "market_value": "2163.96",
+          "quantity": 4,
+          "unrealized_pnl": "1.879500"
+        },
+        "DOCN": {
+          "avg_cost_basis": "108.764355",
+          "mark_price": "139.8",
+          "market_value": "2376.6",
+          "quantity": 17,
+          "unrealized_pnl": "527.605965"
+        },
+        "FORM": {
+          "avg_cost_basis": "99.319635",
+          "mark_price": "148.44",
+          "market_value": "2226.60",
+          "quantity": 15,
+          "unrealized_pnl": "736.805475"
+        },
+        "IRDM": {
+          "avg_cost_basis": "47.783880",
+          "mark_price": "47.7",
+          "market_value": "2337.3",
+          "quantity": 49,
+          "unrealized_pnl": "-4.110120"
+        },
+        "LITE": {
+          "avg_cost_basis": "901.490520",
+          "mark_price": "1045.78",
+          "market_value": "2091.56",
+          "quantity": 2,
+          "unrealized_pnl": "288.578960"
+        },
+        "MRNA": {
+          "avg_cost_basis": "186.703305",
+          "mark_price": "188.94",
+          "market_value": "2267.28",
+          "quantity": 12,
+          "unrealized_pnl": "26.840340"
+        },
+        "MU": {
+          "avg_cost_basis": "941.260395",
+          "mark_price": "1097",
+          "market_value": "2194",
+          "quantity": 2,
+          "unrealized_pnl": "311.479210"
+        },
+        "RVMD": {
+          "avg_cost_basis": "204.6258981818181818181818182",
+          "mark_price": "205.89",
+          "market_value": "2264.79",
+          "quantity": 11,
+          "unrealized_pnl": "13.9051199999999999999999998"
+        },
+        "SNDK": {
+          "avg_cost_basis": "190.845375",
+          "mark_price": "223.46",
+          "market_value": "2234.60",
+          "quantity": 10,
+          "unrealized_pnl": "326.146250"
+        },
+        "VIAV": {
+          "avg_cost_basis": "35.667825",
+          "mark_price": "44.78",
+          "market_value": "2462.90",
+          "quantity": 55,
+          "unrealized_pnl": "501.169625"
+        },
+        "VICR": {
+          "avg_cost_basis": "183.19155",
+          "mark_price": "308.59",
+          "market_value": "2160.13",
+          "quantity": 7,
+          "unrealized_pnl": "877.78915"
+        },
+        "WDC": {
+          "avg_cost_basis": "444.686232",
+          "mark_price": "462.31",
+          "market_value": "2311.55",
+          "quantity": 5,
+          "unrealized_pnl": "88.118840"
+        }
+      },
+      "transaction_count": 31,
+      "transactions": [
+        {
+          "cost": "0.7800",
+          "notional": "1560",
+          "price": "65",
+          "quantity": 24,
+          "realized_pnl": "-389.113680",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "ARWR"
+        },
+        {
+          "cost": "0.887975",
+          "notional": "1775.95",
+          "price": "355.19",
+          "quantity": 5,
+          "realized_pnl": "-110.330200",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "CIEN"
+        },
+        {
+          "cost": "1.365395",
+          "notional": "2730.79",
+          "price": "118.73",
+          "quantity": 23,
+          "realized_pnl": "731.105945",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "INTC"
+        },
+        {
+          "cost": "1.006600",
+          "notional": "2013.20",
+          "price": "402.64",
+          "quantity": 5,
+          "realized_pnl": "306.591025",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "TER"
+        },
+        {
+          "cost": "0.142310",
+          "notional": "284.62",
+          "price": "284.62",
+          "quantity": 1,
+          "realized_pnl": "80.875940",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "BE"
+        },
+        {
+          "cost": "0.067970",
+          "notional": "135.94",
+          "price": "135.94",
+          "quantity": 1,
+          "realized_pnl": "27.107675",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "DOCN"
+        },
+        {
+          "cost": "0.373625",
+          "notional": "747.25",
+          "price": "149.45",
+          "quantity": 5,
+          "realized_pnl": "250.278200",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "FORM"
+        },
+        {
+          "cost": "0.021135",
+          "notional": "42.27",
+          "price": "42.27",
+          "quantity": 1,
+          "realized_pnl": "6.581040",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "VIAV"
+        },
+        {
+          "cost": "0.4950",
+          "notional": "990",
+          "price": "330",
+          "quantity": 3,
+          "realized_pnl": "439.93035",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "VICR"
+        },
+        {
+          "cost": "0.199340",
+          "notional": "398.68",
+          "price": "99.67",
+          "quantity": 4,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "AAOI"
+        },
+        {
+          "cost": "0.2040",
+          "notional": "408",
+          "price": "204",
+          "quantity": 2,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "RVMD"
+        },
+        {
+          "cost": "0.225780",
+          "notional": "451.56",
+          "price": "451.56",
+          "quantity": 1,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "WDC"
+        },
+        {
+          "cost": "0.91905",
+          "notional": "1838.1",
+          "price": "612.7",
+          "quantity": 3,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "AMD"
+        },
+        {
+          "cost": "1.080500",
+          "notional": "2161.00",
+          "price": "540.25",
+          "quantity": 4,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "DELL"
+        },
+        {
+          "cost": "1.170120",
+          "notional": "2340.24",
+          "price": "47.76",
+          "quantity": 49,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "IRDM"
+        },
+        {
+          "cost": "1.119660",
+          "notional": "2239.32",
+          "price": "186.61",
+          "quantity": 12,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "MRNA"
+        }
+      ],
+      "unrealized_pnl": "4380.143650000000000000000000"
+    },
+    "blocked_intents": [],
+    "checkpoint_index": 2,
+    "checkpoint_sha256": "a5d049cb9a4422ccb107b7e6037976562a9beb2432c2bba346cfab3297da0f63",
+    "checkpoint_type": "SIGNAL",
+    "eligible_universe_count": 677,
+    "execution_date": "2026-10-01",
+    "filing": {
+      "accession": "0001004726-26-007016",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1100663/000100472626007016/primary_doc.xml",
+      "file_date": "2026-08-24",
+      "holdings_count": 947,
+      "normalized_holdings_sha256": "c841124b8e0aa7eba175d94f2c4f5d9b575ca76a7512df63ed7d49785c2d15f3",
+      "period_ending": "2026-06-30",
+      "raw_holdings_sha256": "63ad4a78d5b5910fa4b80f19845b7c10370a97ff26c92f565b01045737aacea3",
+      "resolved_count": 810,
+      "unresolved_count": 137
+    },
+    "filings_searched_through": "2026-09-30",
+    "frozen_config": {
+      "base_cost_bps": "0.0005",
+      "starting_capital": "30000",
+      "stress_cost_bps": "0.0010",
+      "top_n": 15,
+      "vol_target_annualized": null
+    },
+    "generation_git_head_sha": "20b6f1292f74263c0aa102170251288ff951eff7",
+    "generation_source_file_sha256": {
+      "scripts/monitor_momentum_prospective.py": "49f804046badebbe99d4267df9606b183a0b68fddf9d1b547059743f92cfbd04",
+      "scripts/research_cross_sectional_momentum.py": "ee5276b67febba75792faf4a7a72d05720145bce25ac9a512017d7f7b724a187",
+      "src/cross_sectional_momentum_research.py": "cde0af38c8c3c91b5a2b33d51449b67a03129d0f8bcf59630056194cbd1ce352",
+      "src/momentum_prospective_monitor.py": "bb95db3d813fa971f79e5be863be1dc3805cb2b5f5c605dc0aa94dbe2d744d32",
+      "src/momentum_prospective_processor.py": "00d5d9dd89b3440ddae71664e34e45449cc2b0870a37296ac6f1d019363ecc2d"
+    },
+    "generation_source_files_committed": true,
+    "input_data_sha256": "529e7f3ec4afbc99d64147903731079731b8d7cedad07d3c070f7e12db23ffe5",
+    "integrity": {
+      "acknowledged_missing_prices": [],
+      "prior_chain_valid": true,
+      "quantity_restatements": [],
+      "reconciled": true,
+      "replay_matches_recorded_decisions": true,
+      "safety": {
+        "no_broker_call_path": {
+          "forbidden_pattern_hits": [],
+          "ok": true
+        },
+        "strategy_enabled": {
+          "ok": true,
+          "strategy_enabled": false
+        }
+      }
+    },
+    "latest_completed_regular_session": "2026-12-30",
+    "previous_checkpoint_sha256": "69a8bfdfc4fb079b8063273cad36aef21596b35688bc8d1060c203da038911b5",
+    "processing_cutoff_ny_date": "2026-12-31",
+    "processing_cutoff_utc": "2026-12-31T20:06:26.408183+00:00",
+    "protocol_freeze_commit_sha": "aab1cd3be7e1e21d3b1003cd3dcc1578605361d1",
+    "selected_ranks": [
+      {
+        "rank": 1,
+        "symbol": "SNDK"
+      },
+      {
+        "rank": 2,
+        "symbol": "MU"
+      },
+      {
+        "rank": 3,
+        "symbol": "LITE"
+      },
+      {
+        "rank": 4,
+        "symbol": "MRNA"
+      },
+      {
+        "rank": 5,
+        "symbol": "RVMD"
+      },
+      {
+        "rank": 6,
+        "symbol": "AAOI"
+      },
+      {
+        "rank": 7,
+        "symbol": "VICR"
+      },
+      {
+        "rank": 8,
+        "symbol": "WDC"
+      },
+      {
+        "rank": 9,
+        "symbol": "DELL"
+      },
+      {
+        "rank": 10,
+        "symbol": "DOCN"
+      },
+      {
+        "rank": 11,
+        "symbol": "AMD"
+      },
+      {
+        "rank": 12,
+        "symbol": "VIAV"
+      },
+      {
+        "rank": 13,
+        "symbol": "BE"
+      },
+      {
+        "rank": 14,
+        "symbol": "FORM"
+      },
+      {
+        "rank": 15,
+        "symbol": "IRDM"
+      }
+    ],
+    "selected_symbols": [
+      "SNDK",
+      "MU",
+      "LITE",
+      "MRNA",
+      "RVMD",
+      "AAOI",
+      "VICR",
+      "WDC",
+      "DELL",
+      "DOCN",
+      "AMD",
+      "VIAV",
+      "BE",
+      "FORM",
+      "IRDM"
+    ],
+    "signal_date": "2026-09-30",
+    "spy_trend_filter_state": true,
+    "status": "SIGNAL_RECORDED",
+    "stress_ledger": {
+      "blocked_intents": [],
+      "cash": "2071.489890",
+      "cumulative_costs": "48.440110",
+      "cumulative_realized_pnl": "1333.422590",
+      "equity": "35698.949890",
+      "gross_exposure_pct": "0.9419733662647520526268342847",
+      "max_drawdown_pct": "0.09167536703929606605976104621",
+      "positions": {
+        "AAOI": {
+          "avg_cost_basis": "103.7223143478260869565217391",
+          "mark_price": "107.32",
+          "market_value": "2468.36",
+          "quantity": 23,
+          "unrealized_pnl": "82.7467700000000000000000007"
+        },
+        "AMD": {
+          "avg_cost_basis": "613.31270",
+          "mark_price": "615.73",
+          "market_value": "1847.19",
+          "quantity": 3,
+          "unrealized_pnl": "7.25190"
+        },
+        "BE": {
+          "avg_cost_basis": "203.70350",
+          "mark_price": "277.58",
+          "market_value": "2220.64",
+          "quantity": 8,
+          "unrealized_pnl": "591.01200"
+        },
+        "DELL": {
+          "avg_cost_basis": "540.790250",
+          "mark_price": "540.99",
+          "market_value": "2163.96",
+          "quantity": 4,
+          "unrealized_pnl": "0.799000"
+        },
+        "DOCN": {
+          "avg_cost_basis": "108.818710",
+          "mark_price": "139.8",
+          "market_value": "2376.6",
+          "quantity": 17,
+          "unrealized_pnl": "526.681930"
+        },
+        "FORM": {
+          "avg_cost_basis": "99.369270",
+          "mark_price": "148.44",
+          "market_value": "2226.60",
+          "quantity": 15,
+          "unrealized_pnl": "736.060950"
+        },
+        "IRDM": {
+          "avg_cost_basis": "47.807760",
+          "mark_price": "47.7",
+          "market_value": "2337.3",
+          "quantity": 49,
+          "unrealized_pnl": "-5.280240"
+        },
+        "LITE": {
+          "avg_cost_basis": "901.941040",
+          "mark_price": "1045.78",
+          "market_value": "2091.56",
+          "quantity": 2,
+          "unrealized_pnl": "287.677920"
+        },
+        "MRNA": {
+          "avg_cost_basis": "186.796610",
+          "mark_price": "188.94",
+          "market_value": "2267.28",
+          "quantity": 12,
+          "unrealized_pnl": "25.720680"
+        },
+        "MU": {
+          "avg_cost_basis": "941.730790",
+          "mark_price": "1097",
+          "market_value": "2194",
+          "quantity": 2,
+          "unrealized_pnl": "310.538420"
+        },
+        "RVMD": {
+          "avg_cost_basis": "204.728160",
+          "mark_price": "205.89",
+          "market_value": "2264.79",
+          "quantity": 11,
+          "unrealized_pnl": "12.780240"
+        },
+        "SNDK": {
+          "avg_cost_basis": "190.940750",
+          "mark_price": "223.46",
+          "market_value": "2234.60",
+          "quantity": 10,
+          "unrealized_pnl": "325.192500"
+        },
+        "VIAV": {
+          "avg_cost_basis": "35.685650",
+          "mark_price": "44.78",
+          "market_value": "2462.90",
+          "quantity": 55,
+          "unrealized_pnl": "500.189250"
+        },
+        "VICR": {
+          "avg_cost_basis": "183.28310",
+          "mark_price": "308.59",
+          "market_value": "2160.13",
+          "quantity": 7,
+          "unrealized_pnl": "877.14830"
+        },
+        "WDC": {
+          "avg_cost_basis": "444.908464",
+          "mark_price": "462.31",
+          "market_value": "2311.55",
+          "quantity": 5,
+          "unrealized_pnl": "87.007680"
+        }
+      },
+      "transaction_count": 31,
+      "transactions": [
+        {
+          "cost": "1.5600",
+          "notional": "1560",
+          "price": "65",
+          "quantity": 24,
+          "realized_pnl": "-390.867360",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "ARWR"
+        },
+        {
+          "cost": "1.775950",
+          "notional": "1775.95",
+          "price": "355.19",
+          "quantity": 5,
+          "realized_pnl": "-112.160400",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "CIEN"
+        },
+        {
+          "cost": "2.730790",
+          "notional": "2730.79",
+          "price": "118.73",
+          "quantity": 23,
+          "realized_pnl": "728.741890",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "INTC"
+        },
+        {
+          "cost": "2.013200",
+          "notional": "2013.20",
+          "price": "402.64",
+          "quantity": 5,
+          "realized_pnl": "304.732050",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "TER"
+        },
+        {
+          "cost": "0.284620",
+          "notional": "284.62",
+          "price": "284.62",
+          "quantity": 1,
+          "realized_pnl": "80.631880",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "BE"
+        },
+        {
+          "cost": "0.135940",
+          "notional": "135.94",
+          "price": "135.94",
+          "quantity": 1,
+          "realized_pnl": "26.985350",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "DOCN"
+        },
+        {
+          "cost": "0.747250",
+          "notional": "747.25",
+          "price": "149.45",
+          "quantity": 5,
+          "realized_pnl": "249.656400",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "FORM"
+        },
+        {
+          "cost": "0.042270",
+          "notional": "42.27",
+          "price": "42.27",
+          "quantity": 1,
+          "realized_pnl": "6.542080",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "VIAV"
+        },
+        {
+          "cost": "0.9900",
+          "notional": "990",
+          "price": "330",
+          "quantity": 3,
+          "realized_pnl": "439.16070",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "VICR"
+        },
+        {
+          "cost": "0.398680",
+          "notional": "398.68",
+          "price": "99.67",
+          "quantity": 4,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "AAOI"
+        },
+        {
+          "cost": "0.4080",
+          "notional": "408",
+          "price": "204",
+          "quantity": 2,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "RVMD"
+        },
+        {
+          "cost": "0.451560",
+          "notional": "451.56",
+          "price": "451.56",
+          "quantity": 1,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "WDC"
+        },
+        {
+          "cost": "1.83810",
+          "notional": "1838.1",
+          "price": "612.7",
+          "quantity": 3,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "AMD"
+        },
+        {
+          "cost": "2.161000",
+          "notional": "2161.00",
+          "price": "540.25",
+          "quantity": 4,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "DELL"
+        },
+        {
+          "cost": "2.340240",
+          "notional": "2340.24",
+          "price": "47.76",
+          "quantity": 49,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "IRDM"
+        },
+        {
+          "cost": "2.239320",
+          "notional": "2239.32",
+          "price": "186.61",
+          "quantity": 12,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "MRNA"
+        }
+      ],
+      "unrealized_pnl": "4365.527300000000000000000001"
+    },
+    "timeliness": {
+      "completed_sessions_after_execution": 62,
+      "label": "RECONSTRUCTED_LATE"
+    },
+    "universe_symbols_without_signal_bar": []
+  },
+  {
+    "base_ledger": {
+      "blocked_intents": [],
+      "cash": "1732.1712000",
+      "cumulative_costs": "31.0388000",
+      "cumulative_realized_pnl": "1014.782916136363636363636364",
+      "equity": "26349.0912000",
+      "gross_exposure_pct": "0.9342606852413945874535513392",
+      "max_drawdown_pct": "0.2740187207705594007453141470",
+      "positions": {
+        "AAOI": {
+          "avg_cost_basis": "99.85066961538461538461538462",
+          "mark_price": "62.5",
+          "market_value": "1625.0",
+          "quantity": 26,
+          "unrealized_pnl": "-971.1174100000000000000000001"
+        },
+        "DELL": {
+          "avg_cost_basis": "540.520125",
+          "mark_price": "392.78",
+          "market_value": "1571.12",
+          "quantity": 4,
+          "unrealized_pnl": "-590.960500"
+        },
+        "DOCN": {
+          "avg_cost_basis": "105.9939705",
+          "mark_price": "89.79",
+          "market_value": "1795.80",
+          "quantity": 20,
+          "unrealized_pnl": "-324.0794100"
+        },
+        "FORM": {
+          "avg_cost_basis": "96.88591875",
+          "mark_price": "87.3",
+          "market_value": "1746.0",
+          "quantity": 20,
+          "unrealized_pnl": "-191.71837500"
+        },
+        "ILMN": {
+          "avg_cost_basis": "236.128005",
+          "mark_price": "226.58",
+          "market_value": "1586.06",
+          "quantity": 7,
+          "unrealized_pnl": "-66.836035"
+        },
+        "INTC": {
+          "avg_cost_basis": "65.43270",
+          "mark_price": "59.97",
+          "market_value": "1679.16",
+          "quantity": 28,
+          "unrealized_pnl": "-152.95560"
+        },
+        "LITE": {
+          "avg_cost_basis": "901.490520",
+          "mark_price": "684.4",
+          "market_value": "1368.8",
+          "quantity": 2,
+          "unrealized_pnl": "-434.181040"
+        },
+        "MRNA": {
+          "avg_cost_basis": "186.703305",
+          "mark_price": "220.83",
+          "market_value": "1766.64",
+          "quantity": 8,
+          "unrealized_pnl": "273.013560"
+        },
+        "MRVL": {
+          "avg_cost_basis": "191.6507775",
+          "mark_price": "171.41",
+          "market_value": "1542.69",
+          "quantity": 9,
+          "unrealized_pnl": "-182.1669975"
+        },
+        "MU": {
+          "avg_cost_basis": "941.260395",
+          "mark_price": "833.43",
+          "market_value": "1666.86",
+          "quantity": 2,
+          "unrealized_pnl": "-215.660790"
+        },
+        "RVMD": {
+          "avg_cost_basis": "204.6258981818181818181818182",
+          "mark_price": "188.17",
+          "market_value": "1693.53",
+          "quantity": 9,
+          "unrealized_pnl": "-148.1030836363636363636363638"
+        },
+        "SNDK": {
+          "avg_cost_basis": "183.174875",
+          "mark_price": "134.39",
+          "market_value": "1612.68",
+          "quantity": 12,
+          "unrealized_pnl": "-585.418500"
+        },
+        "VIAV": {
+          "avg_cost_basis": "35.16199844262295081967213115",
+          "mark_price": "27.8",
+          "market_value": "1695.8",
+          "quantity": 61,
+          "unrealized_pnl": "-449.0819050000000000000000002"
+        },
+        "VICR": {
+          "avg_cost_basis": "185.5304966666666666666666667",
+          "mark_price": "174.97",
+          "market_value": "1574.73",
+          "quantity": 9,
+          "unrealized_pnl": "-95.0444700000000000000000003"
+        },
+        "WDC": {
+          "avg_cost_basis": "444.686232",
+          "mark_price": "338.41",
+          "market_value": "1692.05",
+          "quantity": 5,
+          "unrealized_pnl": "-531.381160"
+        }
+      },
+      "transaction_count": 45,
+      "transactions": [
+        {
+          "cost": "0.7660575",
+          "notional": "1532.115",
+          "price": "510.705",
+          "quantity": 3,
+          "realized_pnl": "-307.6701075",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "AMD"
+        },
+        {
+          "cost": "0.824120",
+          "notional": "1648.24",
+          "price": "206.03",
+          "quantity": 8,
+          "realized_pnl": "18.601880",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "BE"
+        },
+        {
+          "cost": "1.090985",
+          "notional": "2181.97",
+          "price": "44.53",
+          "quantity": 49,
+          "realized_pnl": "-160.531105",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "IRDM"
+        },
+        {
+          "cost": "0.448320",
+          "notional": "896.64",
+          "price": "224.16",
+          "quantity": 4,
+          "realized_pnl": "149.378460",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "MRNA"
+        },
+        {
+          "cost": "0.190710",
+          "notional": "381.42",
+          "price": "190.71",
+          "quantity": 2,
+          "realized_pnl": "-28.0225063636363636363636364",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "RVMD"
+        },
+        {
+          "cost": "0.105795",
+          "notional": "211.59",
+          "price": "70.53",
+          "quantity": 3,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "AAOI"
+        },
+        {
+          "cost": "0.135375",
+          "notional": "270.75",
+          "price": "90.25",
+          "quantity": 3,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "DOCN"
+        },
+        {
+          "cost": "0.223850",
+          "notional": "447.70",
+          "price": "89.54",
+          "quantity": 5,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "FORM"
+        },
+        {
+          "cost": "0.144750",
+          "notional": "289.50",
+          "price": "144.75",
+          "quantity": 2,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "SNDK"
+        },
+        {
+          "cost": "0.091530",
+          "notional": "183.06",
+          "price": "30.51",
+          "quantity": 6,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "VIAV"
+        },
+        {
+          "cost": "0.193620",
+          "notional": "387.24",
+          "price": "193.62",
+          "quantity": 2,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "VICR"
+        },
+        {
+          "cost": "0.826035",
+          "notional": "1652.07",
+          "price": "236.01",
+          "quantity": 7,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "ILMN"
+        },
+        {
+          "cost": "0.91560",
+          "notional": "1831.2",
+          "price": "65.4",
+          "quantity": 28,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "INTC"
+        },
+        {
+          "cost": "0.8619975",
+          "notional": "1723.995",
+          "price": "191.555",
+          "quantity": 9,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "MRVL"
+        }
+      ],
+      "unrealized_pnl": "-4665.691716136363636363636364"
+    },
+    "blocked_intents": [],
+    "checkpoint_index": 3,
+    "checkpoint_sha256": "ca5ebfae8ed73323f97877ef0362b1ebdefce5674a152e8b13199e7405082bc2",
+    "checkpoint_type": "SIGNAL",
+    "eligible_universe_count": 669,
+    "execution_date": "2026-11-02",
+    "filing": {
+      "accession": "0001004726-26-007016",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1100663/000100472626007016/primary_doc.xml",
+      "file_date": "2026-08-24",
+      "holdings_count": 947,
+      "normalized_holdings_sha256": "c841124b8e0aa7eba175d94f2c4f5d9b575ca76a7512df63ed7d49785c2d15f3",
+      "period_ending": "2026-06-30",
+      "raw_holdings_sha256": "63ad4a78d5b5910fa4b80f19845b7c10370a97ff26c92f565b01045737aacea3",
+      "resolved_count": 810,
+      "unresolved_count": 137
+    },
+    "filings_searched_through": "2026-10-30",
+    "frozen_config": {
+      "base_cost_bps": "0.0005",
+      "starting_capital": "30000",
+      "stress_cost_bps": "0.0010",
+      "top_n": 15,
+      "vol_target_annualized": null
+    },
+    "generation_git_head_sha": "20b6f1292f74263c0aa102170251288ff951eff7",
+    "generation_source_file_sha256": {
+      "scripts/monitor_momentum_prospective.py": "49f804046badebbe99d4267df9606b183a0b68fddf9d1b547059743f92cfbd04",
+      "scripts/research_cross_sectional_momentum.py": "ee5276b67febba75792faf4a7a72d05720145bce25ac9a512017d7f7b724a187",
+      "src/cross_sectional_momentum_research.py": "cde0af38c8c3c91b5a2b33d51449b67a03129d0f8bcf59630056194cbd1ce352",
+      "src/momentum_prospective_monitor.py": "bb95db3d813fa971f79e5be863be1dc3805cb2b5f5c605dc0aa94dbe2d744d32",
+      "src/momentum_prospective_processor.py": "00d5d9dd89b3440ddae71664e34e45449cc2b0870a37296ac6f1d019363ecc2d"
+    },
+    "generation_source_files_committed": true,
+    "input_data_sha256": "3fb9ceadd53e6faf7f077b4ca4f761cce32c7a03240e0300b4387b01efe21396",
+    "integrity": {
+      "acknowledged_missing_prices": [],
+      "prior_chain_valid": true,
+      "quantity_restatements": [],
+      "reconciled": true,
+      "replay_matches_recorded_decisions": true,
+      "safety": {
+        "no_broker_call_path": {
+          "forbidden_pattern_hits": [],
+          "ok": true
+        },
+        "strategy_enabled": {
+          "ok": true,
+          "strategy_enabled": false
+        }
+      }
+    },
+    "latest_completed_regular_session": "2026-12-30",
+    "previous_checkpoint_sha256": "a5d049cb9a4422ccb107b7e6037976562a9beb2432c2bba346cfab3297da0f63",
+    "processing_cutoff_ny_date": "2026-12-31",
+    "processing_cutoff_utc": "2026-12-31T20:10:44.285884+00:00",
+    "protocol_freeze_commit_sha": "aab1cd3be7e1e21d3b1003cd3dcc1578605361d1",
+    "selected_ranks": [
+      {
+        "rank": 1,
+        "symbol": "SNDK"
+      },
+      {
+        "rank": 2,
+        "symbol": "MRNA"
+      },
+      {
+        "rank": 3,
+        "symbol": "LITE"
+      },
+      {
+        "rank": 4,
+        "symbol": "MU"
+      },
+      {
+        "rank": 5,
+        "symbol": "RVMD"
+      },
+      {
+        "rank": 6,
+        "symbol": "DOCN"
+      },
+      {
+        "rank": 7,
+        "symbol": "VICR"
+      },
+      {
+        "rank": 8,
+        "symbol": "DELL"
+      },
+      {
+        "rank": 9,
+        "symbol": "WDC"
+      },
+      {
+        "rank": 10,
+        "symbol": "VIAV"
+      },
+      {
+        "rank": 11,
+        "symbol": "FORM"
+      },
+      {
+        "rank": 12,
+        "symbol": "AAOI"
+      },
+      {
+        "rank": 13,
+        "symbol": "MRVL"
+      },
+      {
+        "rank": 14,
+        "symbol": "INTC"
+      },
+      {
+        "rank": 15,
+        "symbol": "ILMN"
+      }
+    ],
+    "selected_symbols": [
+      "SNDK",
+      "MRNA",
+      "LITE",
+      "MU",
+      "RVMD",
+      "DOCN",
+      "VICR",
+      "DELL",
+      "WDC",
+      "VIAV",
+      "FORM",
+      "AAOI",
+      "MRVL",
+      "INTC",
+      "ILMN"
+    ],
+    "signal_date": "2026-10-30",
+    "spy_trend_filter_state": true,
+    "status": "SIGNAL_RECORDED",
+    "stress_ledger": {
+      "blocked_intents": [],
+      "cash": "1701.1324000",
+      "cumulative_costs": "62.0776000",
+      "cumulative_realized_pnl": "998.3781050",
+      "equity": "26318.0524000",
+      "gross_exposure_pct": "0.9353625270538636058039005956",
+      "max_drawdown_pct": "0.2743896997670780409823313640",
+      "positions": {
+        "AAOI": {
+          "avg_cost_basis": "99.90056999999999999999999996",
+          "mark_price": "62.5",
+          "market_value": "1625.0",
+          "quantity": 26,
+          "unrealized_pnl": "-972.4148199999999999999999990"
+        },
+        "DELL": {
+          "avg_cost_basis": "540.790250",
+          "mark_price": "392.78",
+          "market_value": "1571.12",
+          "quantity": 4,
+          "unrealized_pnl": "-592.041000"
+        },
+        "DOCN": {
+          "avg_cost_basis": "106.046941",
+          "mark_price": "89.79",
+          "market_value": "1795.80",
+          "quantity": 20,
+          "unrealized_pnl": "-325.138820"
+        },
+        "FORM": {
+          "avg_cost_basis": "96.9343375",
+          "mark_price": "87.3",
+          "market_value": "1746.0",
+          "quantity": 20,
+          "unrealized_pnl": "-192.6867500"
+        },
+        "ILMN": {
+          "avg_cost_basis": "236.246010",
+          "mark_price": "226.58",
+          "market_value": "1586.06",
+          "quantity": 7,
+          "unrealized_pnl": "-67.662070"
+        },
+        "INTC": {
+          "avg_cost_basis": "65.46540",
+          "mark_price": "59.97",
+          "market_value": "1679.16",
+          "quantity": 28,
+          "unrealized_pnl": "-153.87120"
+        },
+        "LITE": {
+          "avg_cost_basis": "901.941040",
+          "mark_price": "684.4",
+          "market_value": "1368.8",
+          "quantity": 2,
+          "unrealized_pnl": "-435.082080"
+        },
+        "MRNA": {
+          "avg_cost_basis": "186.796610",
+          "mark_price": "220.83",
+          "market_value": "1766.64",
+          "quantity": 8,
+          "unrealized_pnl": "272.267120"
+        },
+        "MRVL": {
+          "avg_cost_basis": "191.7465550",
+          "mark_price": "171.41",
+          "market_value": "1542.69",
+          "quantity": 9,
+          "unrealized_pnl": "-183.0289950"
+        },
+        "MU": {
+          "avg_cost_basis": "941.730790",
+          "mark_price": "833.43",
+          "market_value": "1666.86",
+          "quantity": 2,
+          "unrealized_pnl": "-216.601580"
+        },
+        "RVMD": {
+          "avg_cost_basis": "204.728160",
+          "mark_price": "188.17",
+          "market_value": "1693.53",
+          "quantity": 9,
+          "unrealized_pnl": "-149.023440"
+        },
+        "SNDK": {
+          "avg_cost_basis": "183.2664166666666666666666667",
+          "mark_price": "134.39",
+          "market_value": "1612.68",
+          "quantity": 12,
+          "unrealized_pnl": "-586.5170000000000000000000004"
+        },
+        "VIAV": {
+          "avg_cost_basis": "35.17957065573770491803278689",
+          "mark_price": "27.8",
+          "market_value": "1695.8",
+          "quantity": 61,
+          "unrealized_pnl": "-450.1538100000000000000000003"
+        },
+        "VICR": {
+          "avg_cost_basis": "185.6232155555555555555555556",
+          "mark_price": "174.97",
+          "market_value": "1574.73",
+          "quantity": 9,
+          "unrealized_pnl": "-95.8789400000000000000000004"
+        },
+        "WDC": {
+          "avg_cost_basis": "444.908464",
+          "mark_price": "338.41",
+          "market_value": "1692.05",
+          "quantity": 5,
+          "unrealized_pnl": "-532.492320"
+        }
+      },
+      "transaction_count": 45,
+      "transactions": [
+        {
+          "cost": "1.5321150",
+          "notional": "1532.115",
+          "price": "510.705",
+          "quantity": 3,
+          "realized_pnl": "-309.3552150",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "AMD"
+        },
+        {
+          "cost": "1.648240",
+          "notional": "1648.24",
+          "price": "206.03",
+          "quantity": 8,
+          "realized_pnl": "16.963760",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "BE"
+        },
+        {
+          "cost": "2.181970",
+          "notional": "2181.97",
+          "price": "44.53",
+          "quantity": 49,
+          "realized_pnl": "-162.792210",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "IRDM"
+        },
+        {
+          "cost": "0.896640",
+          "notional": "896.64",
+          "price": "224.16",
+          "quantity": 4,
+          "realized_pnl": "148.556920",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "MRNA"
+        },
+        {
+          "cost": "0.381420",
+          "notional": "381.42",
+          "price": "190.71",
+          "quantity": 2,
+          "realized_pnl": "-28.417740",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "RVMD"
+        },
+        {
+          "cost": "0.211590",
+          "notional": "211.59",
+          "price": "70.53",
+          "quantity": 3,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "AAOI"
+        },
+        {
+          "cost": "0.270750",
+          "notional": "270.75",
+          "price": "90.25",
+          "quantity": 3,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "DOCN"
+        },
+        {
+          "cost": "0.447700",
+          "notional": "447.70",
+          "price": "89.54",
+          "quantity": 5,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "FORM"
+        },
+        {
+          "cost": "0.289500",
+          "notional": "289.50",
+          "price": "144.75",
+          "quantity": 2,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "SNDK"
+        },
+        {
+          "cost": "0.183060",
+          "notional": "183.06",
+          "price": "30.51",
+          "quantity": 6,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "VIAV"
+        },
+        {
+          "cost": "0.387240",
+          "notional": "387.24",
+          "price": "193.62",
+          "quantity": 2,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "VICR"
+        },
+        {
+          "cost": "1.652070",
+          "notional": "1652.07",
+          "price": "236.01",
+          "quantity": 7,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "ILMN"
+        },
+        {
+          "cost": "1.83120",
+          "notional": "1831.2",
+          "price": "65.4",
+          "quantity": 28,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "INTC"
+        },
+        {
+          "cost": "1.7239950",
+          "notional": "1723.995",
+          "price": "191.555",
+          "quantity": 9,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "MRVL"
+        }
+      ],
+      "unrealized_pnl": "-4680.325704999999999999999999"
+    },
+    "timeliness": {
+      "completed_sessions_after_execution": 40,
+      "label": "RECONSTRUCTED_LATE"
+    },
+    "universe_symbols_without_signal_bar": [
+      "MSGS",
+      "QRVO",
+      "WBD"
+    ]
+  },
+  {
+    "base_ledger": {
+      "blocked_intents": [],
+      "cash": "2341.3026445",
+      "cumulative_costs": "38.5083555",
+      "cumulative_realized_pnl": "-220.2098770454545454545454544",
+      "equity": "24465.2526445",
+      "gross_exposure_pct": "0.9043009006070352170811812031",
+      "max_drawdown_pct": "0.4347995015467646591991904067",
+      "positions": {
+        "AAOI": {
+          "avg_cost_basis": "84.195410000000000000000000",
+          "mark_price": "43.8",
+          "market_value": "1576.8",
+          "quantity": 36,
+          "unrealized_pnl": "-1454.234760000000000000000000"
+        },
+        "AMD": {
+          "avg_cost_basis": "439.189485",
+          "mark_price": "463.7",
+          "market_value": "1391.1",
+          "quantity": 3,
+          "unrealized_pnl": "73.531545"
+        },
+        "DELL": {
+          "avg_cost_basis": "540.520125",
+          "mark_price": "353.01",
+          "market_value": "1412.04",
+          "quantity": 4,
+          "unrealized_pnl": "-750.040500"
+        },
+        "HPE": {
+          "avg_cost_basis": "44.982480",
+          "mark_price": "46.5",
+          "market_value": "1627.5",
+          "quantity": 35,
+          "unrealized_pnl": "53.113200"
+        },
+        "INTC": {
+          "avg_cost_basis": "65.43270",
+          "mark_price": "62.54",
+          "market_value": "1626.04",
+          "quantity": 26,
+          "unrealized_pnl": "-75.21020"
+        },
+        "LITE": {
+          "avg_cost_basis": "901.490520",
+          "mark_price": "580.35",
+          "market_value": "1160.70",
+          "quantity": 2,
+          "unrealized_pnl": "-642.281040"
+        },
+        "MRNA": {
+          "avg_cost_basis": "186.703305",
+          "mark_price": "238.53",
+          "market_value": "1431.18",
+          "quantity": 6,
+          "unrealized_pnl": "310.960170"
+        },
+        "MRVL": {
+          "avg_cost_basis": "187.44517575",
+          "mark_price": "153.67",
+          "market_value": "1536.70",
+          "quantity": 10,
+          "unrealized_pnl": "-337.75175750"
+        },
+        "MU": {
+          "avg_cost_basis": "941.260395",
+          "mark_price": "731.44",
+          "market_value": "1462.88",
+          "quantity": 2,
+          "unrealized_pnl": "-419.640790"
+        },
+        "OKTA": {
+          "avg_cost_basis": "212.486190",
+          "mark_price": "206.28",
+          "market_value": "1443.96",
+          "quantity": 7,
+          "unrealized_pnl": "-43.443330"
+        },
+        "RNG": {
+          "avg_cost_basis": "69.504735",
+          "mark_price": "70.4",
+          "market_value": "1619.2",
+          "quantity": 23,
+          "unrealized_pnl": "20.591095"
+        },
+        "RVMD": {
+          "avg_cost_basis": "204.6258981818181818181818182",
+          "mark_price": "178.3",
+          "market_value": "1426.4",
+          "quantity": 8,
+          "unrealized_pnl": "-210.6071854545454545454545456"
+        },
+        "SNDK": {
+          "avg_cost_basis": "155.6557301470588235294117647",
+          "mark_price": "93.87",
+          "market_value": "1595.79",
+          "quantity": 17,
+          "unrealized_pnl": "-1050.357412500000000000000000"
+        },
+        "VICR": {
+          "avg_cost_basis": "182.408158500000000000000000",
+          "mark_price": "146.55",
+          "market_value": "1465.50",
+          "quantity": 10,
+          "unrealized_pnl": "-358.581585000000000000000000"
+        },
+        "WDC": {
+          "avg_cost_basis": "444.686232",
+          "mark_price": "337.04",
+          "market_value": "1348.16",
+          "quantity": 4,
+          "unrealized_pnl": "-430.584928"
+        }
+      },
+      "transaction_count": 61,
+      "transactions": [
+        {
+          "cost": "0.789200",
+          "notional": "1578.40",
+          "price": "78.92",
+          "quantity": 20,
+          "realized_pnl": "-542.2686100",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "DOCN"
+        },
+        {
+          "cost": "0.837800",
+          "notional": "1675.60",
+          "price": "83.78",
+          "quantity": 20,
+          "realized_pnl": "-262.95617500",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "FORM"
+        },
+        {
+          "cost": "0.7596540",
+          "notional": "1519.308",
+          "price": "217.044",
+          "quantity": 7,
+          "realized_pnl": "-134.3476890",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "ILMN"
+        },
+        {
+          "cost": "0.9448290",
+          "notional": "1889.658",
+          "price": "30.978",
+          "quantity": 61,
+          "realized_pnl": "-256.1687340000000000000000002",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "VIAV"
+        },
+        {
+          "cost": "0.060020",
+          "notional": "120.04",
+          "price": "60.02",
+          "quantity": 2,
+          "realized_pnl": "-10.885420",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "INTC"
+        },
+        {
+          "cost": "0.2420",
+          "notional": "484",
+          "price": "242",
+          "quantity": 2,
+          "realized_pnl": "110.351390",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "MRNA"
+        },
+        {
+          "cost": "0.089440",
+          "notional": "178.88",
+          "price": "178.88",
+          "quantity": 1,
+          "realized_pnl": "-25.8353381818181818181818182",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "RVMD"
+        },
+        {
+          "cost": "0.165985",
+          "notional": "331.97",
+          "price": "331.97",
+          "quantity": 1,
+          "realized_pnl": "-112.882217",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "WDC"
+        },
+        {
+          "cost": "0.217350",
+          "notional": "434.70",
+          "price": "43.47",
+          "quantity": 10,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "AAOI"
+        },
+        {
+          "cost": "0.074760",
+          "notional": "149.52",
+          "price": "149.52",
+          "quantity": 1,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "MRVL"
+        },
+        {
+          "cost": "0.2239125",
+          "notional": "447.825",
+          "price": "89.565",
+          "quantity": 5,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "SNDK"
+        },
+        {
+          "cost": "0.077115",
+          "notional": "154.23",
+          "price": "154.23",
+          "quantity": 1,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "VICR"
+        },
+        {
+          "cost": "0.658455",
+          "notional": "1316.91",
+          "price": "438.97",
+          "quantity": 3,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "AMD"
+        },
+        {
+          "cost": "0.786800",
+          "notional": "1573.60",
+          "price": "44.96",
+          "quantity": 35,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "HPE"
+        },
+        {
+          "cost": "0.743330",
+          "notional": "1486.66",
+          "price": "212.38",
+          "quantity": 7,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "OKTA"
+        },
+        {
+          "cost": "0.798905",
+          "notional": "1597.81",
+          "price": "69.47",
+          "quantity": 23,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "RNG"
+        }
+      ],
+      "unrealized_pnl": "-5314.537478454545454545454546"
+    },
+    "blocked_intents": [],
+    "checkpoint_index": 4,
+    "checkpoint_sha256": "e3da0c1a75ad7916373b1b33d4abf981158cef990ca19fc95db48dd8ec000afe",
+    "checkpoint_type": "SIGNAL",
+    "eligible_universe_count": 686,
+    "execution_date": "2026-12-01",
+    "filing": {
+      "accession": "0001004726-26-011077",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1100663/000100472626011077/primary_doc.xml",
+      "file_date": "2026-11-23",
+      "holdings_count": 944,
+      "normalized_holdings_sha256": "777cb3592f036c16e2df5eeddbfb08fb7a98c2e8142d60d1a7d1defa3107e290",
+      "period_ending": "2026-09-30",
+      "raw_holdings_sha256": "a244ad6074906c333061750b32dd14e1ac0b591a95a37d910a648a86add0d9b7",
+      "resolved_count": 816,
+      "unresolved_count": 128
+    },
+    "filings_searched_through": "2026-11-30",
+    "frozen_config": {
+      "base_cost_bps": "0.0005",
+      "starting_capital": "30000",
+      "stress_cost_bps": "0.0010",
+      "top_n": 15,
+      "vol_target_annualized": null
+    },
+    "generation_git_head_sha": "20b6f1292f74263c0aa102170251288ff951eff7",
+    "generation_source_file_sha256": {
+      "scripts/monitor_momentum_prospective.py": "49f804046badebbe99d4267df9606b183a0b68fddf9d1b547059743f92cfbd04",
+      "scripts/research_cross_sectional_momentum.py": "ee5276b67febba75792faf4a7a72d05720145bce25ac9a512017d7f7b724a187",
+      "src/cross_sectional_momentum_research.py": "cde0af38c8c3c91b5a2b33d51449b67a03129d0f8bcf59630056194cbd1ce352",
+      "src/momentum_prospective_monitor.py": "bb95db3d813fa971f79e5be863be1dc3805cb2b5f5c605dc0aa94dbe2d744d32",
+      "src/momentum_prospective_processor.py": "00d5d9dd89b3440ddae71664e34e45449cc2b0870a37296ac6f1d019363ecc2d"
+    },
+    "generation_source_files_committed": true,
+    "input_data_sha256": "3845f3303bc1ddbe0c3260fee2cbedcac3015c03765d939252ea62500dce5a5f",
+    "integrity": {
+      "acknowledged_missing_prices": [],
+      "prior_chain_valid": true,
+      "quantity_restatements": [],
+      "reconciled": true,
+      "replay_matches_recorded_decisions": true,
+      "safety": {
+        "no_broker_call_path": {
+          "forbidden_pattern_hits": [],
+          "ok": true
+        },
+        "strategy_enabled": {
+          "ok": true,
+          "strategy_enabled": false
+        }
+      }
+    },
+    "latest_completed_regular_session": "2026-12-30",
+    "previous_checkpoint_sha256": "ca5ebfae8ed73323f97877ef0362b1ebdefce5674a152e8b13199e7405082bc2",
+    "processing_cutoff_ny_date": "2026-12-31",
+    "processing_cutoff_utc": "2026-12-31T20:18:32.260057+00:00",
+    "protocol_freeze_commit_sha": "aab1cd3be7e1e21d3b1003cd3dcc1578605361d1",
+    "selected_ranks": [
+      {
+        "rank": 1,
+        "symbol": "MRNA"
+      },
+      {
+        "rank": 2,
+        "symbol": "SNDK"
+      },
+      {
+        "rank": 3,
+        "symbol": "MU"
+      },
+      {
+        "rank": 4,
+        "symbol": "DELL"
+      },
+      {
+        "rank": 5,
+        "symbol": "AAOI"
+      },
+      {
+        "rank": 6,
+        "symbol": "RNG"
+      },
+      {
+        "rank": 7,
+        "symbol": "LITE"
+      },
+      {
+        "rank": 8,
+        "symbol": "HPE"
+      },
+      {
+        "rank": 9,
+        "symbol": "OKTA"
+      },
+      {
+        "rank": 10,
+        "symbol": "AMD"
+      },
+      {
+        "rank": 11,
+        "symbol": "WDC"
+      },
+      {
+        "rank": 12,
+        "symbol": "INTC"
+      },
+      {
+        "rank": 13,
+        "symbol": "MRVL"
+      },
+      {
+        "rank": 14,
+        "symbol": "RVMD"
+      },
+      {
+        "rank": 15,
+        "symbol": "VICR"
+      }
+    ],
+    "selected_symbols": [
+      "MRNA",
+      "SNDK",
+      "MU",
+      "DELL",
+      "AAOI",
+      "RNG",
+      "LITE",
+      "HPE",
+      "OKTA",
+      "AMD",
+      "WDC",
+      "INTC",
+      "MRVL",
+      "RVMD",
+      "VICR"
+    ],
+    "signal_date": "2026-11-30",
+    "spy_trend_filter_state": true,
+    "status": "SIGNAL_RECORDED",
+    "stress_ledger": {
+      "blocked_intents": [],
+      "cash": "2302.7942890",
+      "cumulative_costs": "77.0167110",
+      "cumulative_realized_pnl": "-245.0058450000000000000000003",
+      "equity": "24426.7442890",
+      "gross_exposure_pct": "0.9057265159140750359864710008",
+      "max_drawdown_pct": "0.4352778446092170605759565534",
+      "positions": {
+        "AAOI": {
+          "avg_cost_basis": "84.23748666666666666666666664",
+          "mark_price": "43.8",
+          "market_value": "1576.8",
+          "quantity": 36,
+          "unrealized_pnl": "-1455.749519999999999999999999"
+        },
+        "AMD": {
+          "avg_cost_basis": "439.408970",
+          "mark_price": "463.7",
+          "market_value": "1391.1",
+          "quantity": 3,
+          "unrealized_pnl": "72.873090"
+        },
+        "DELL": {
+          "avg_cost_basis": "540.790250",
+          "mark_price": "353.01",
+          "market_value": "1412.04",
+          "quantity": 4,
+          "unrealized_pnl": "-751.121000"
+        },
+        "HPE": {
+          "avg_cost_basis": "45.004960",
+          "mark_price": "46.5",
+          "market_value": "1627.5",
+          "quantity": 35,
+          "unrealized_pnl": "52.326400"
+        },
+        "INTC": {
+          "avg_cost_basis": "65.46540",
+          "mark_price": "62.54",
+          "market_value": "1626.04",
+          "quantity": 26,
+          "unrealized_pnl": "-76.06040"
+        },
+        "LITE": {
+          "avg_cost_basis": "901.941040",
+          "mark_price": "580.35",
+          "market_value": "1160.70",
+          "quantity": 2,
+          "unrealized_pnl": "-643.182080"
+        },
+        "MRNA": {
+          "avg_cost_basis": "186.796610",
+          "mark_price": "238.53",
+          "market_value": "1431.18",
+          "quantity": 6,
+          "unrealized_pnl": "310.400340"
+        },
+        "MRVL": {
+          "avg_cost_basis": "187.5388515",
+          "mark_price": "153.67",
+          "market_value": "1536.70",
+          "quantity": 10,
+          "unrealized_pnl": "-338.6885150"
+        },
+        "MU": {
+          "avg_cost_basis": "941.730790",
+          "mark_price": "731.44",
+          "market_value": "1462.88",
+          "quantity": 2,
+          "unrealized_pnl": "-420.581580"
+        },
+        "OKTA": {
+          "avg_cost_basis": "212.592380",
+          "mark_price": "206.28",
+          "market_value": "1443.96",
+          "quantity": 7,
+          "unrealized_pnl": "-44.186660"
+        },
+        "RNG": {
+          "avg_cost_basis": "69.539470",
+          "mark_price": "70.4",
+          "market_value": "1619.2",
+          "quantity": 23,
+          "unrealized_pnl": "19.792190"
+        },
+        "RVMD": {
+          "avg_cost_basis": "204.728160",
+          "mark_price": "178.3",
+          "market_value": "1426.4",
+          "quantity": 8,
+          "unrealized_pnl": "-211.425280"
+        },
+        "SNDK": {
+          "avg_cost_basis": "155.7335191176470588235294118",
+          "mark_price": "93.87",
+          "market_value": "1595.79",
+          "quantity": 17,
+          "unrealized_pnl": "-1051.679825000000000000000001"
+        },
+        "VICR": {
+          "avg_cost_basis": "182.499317000000000000000000",
+          "mark_price": "146.55",
+          "market_value": "1465.50",
+          "quantity": 10,
+          "unrealized_pnl": "-359.493170000000000000000000"
+        },
+        "WDC": {
+          "avg_cost_basis": "444.908464",
+          "mark_price": "337.04",
+          "market_value": "1348.16",
+          "quantity": 4,
+          "unrealized_pnl": "-431.473856"
+        }
+      },
+      "transaction_count": 61,
+      "transactions": [
+        {
+          "cost": "1.578400",
+          "notional": "1578.40",
+          "price": "78.92",
+          "quantity": 20,
+          "realized_pnl": "-544.117220",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "DOCN"
+        },
+        {
+          "cost": "1.675600",
+          "notional": "1675.60",
+          "price": "83.78",
+          "quantity": 20,
+          "realized_pnl": "-264.7623500",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "FORM"
+        },
+        {
+          "cost": "1.5193080",
+          "notional": "1519.308",
+          "price": "217.044",
+          "quantity": 7,
+          "realized_pnl": "-135.9333780",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "ILMN"
+        },
+        {
+          "cost": "1.8896580",
+          "notional": "1889.658",
+          "price": "30.978",
+          "quantity": 61,
+          "realized_pnl": "-258.1854680000000000000000003",
+          "reason": "removal",
+          "side": "SELL",
+          "symbol": "VIAV"
+        },
+        {
+          "cost": "0.120040",
+          "notional": "120.04",
+          "price": "60.02",
+          "quantity": 2,
+          "realized_pnl": "-11.010840",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "INTC"
+        },
+        {
+          "cost": "0.4840",
+          "notional": "484",
+          "price": "242",
+          "quantity": 2,
+          "realized_pnl": "109.922780",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "MRNA"
+        },
+        {
+          "cost": "0.178880",
+          "notional": "178.88",
+          "price": "178.88",
+          "quantity": 1,
+          "realized_pnl": "-26.027040",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "RVMD"
+        },
+        {
+          "cost": "0.331970",
+          "notional": "331.97",
+          "price": "331.97",
+          "quantity": 1,
+          "realized_pnl": "-113.270434",
+          "reason": "trim",
+          "side": "SELL",
+          "symbol": "WDC"
+        },
+        {
+          "cost": "0.434700",
+          "notional": "434.70",
+          "price": "43.47",
+          "quantity": 10,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "AAOI"
+        },
+        {
+          "cost": "0.149520",
+          "notional": "149.52",
+          "price": "149.52",
+          "quantity": 1,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "MRVL"
+        },
+        {
+          "cost": "0.4478250",
+          "notional": "447.825",
+          "price": "89.565",
+          "quantity": 5,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "SNDK"
+        },
+        {
+          "cost": "0.154230",
+          "notional": "154.23",
+          "price": "154.23",
+          "quantity": 1,
+          "realized_pnl": null,
+          "reason": "top_up",
+          "side": "BUY",
+          "symbol": "VICR"
+        },
+        {
+          "cost": "1.316910",
+          "notional": "1316.91",
+          "price": "438.97",
+          "quantity": 3,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "AMD"
+        },
+        {
+          "cost": "1.573600",
+          "notional": "1573.60",
+          "price": "44.96",
+          "quantity": 35,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "HPE"
+        },
+        {
+          "cost": "1.486660",
+          "notional": "1486.66",
+          "price": "212.38",
+          "quantity": 7,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "OKTA"
+        },
+        {
+          "cost": "1.597810",
+          "notional": "1597.81",
+          "price": "69.47",
+          "quantity": 23,
+          "realized_pnl": null,
+          "reason": "addition",
+          "side": "BUY",
+          "symbol": "RNG"
+        }
+      ],
+      "unrealized_pnl": "-5328.249866000000000000000000"
+    },
+    "timeliness": {
+      "completed_sessions_after_execution": 20,
+      "label": "RECONSTRUCTED_LATE"
+    },
+    "universe_symbols_without_signal_bar": [
+      "KVUE",
+      "MSGS",
+      "QRVO",
+      "ROKU",
+      "WBD"
+    ]
   }
 ]

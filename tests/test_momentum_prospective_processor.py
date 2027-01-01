@@ -6,7 +6,6 @@ from __future__ import annotations
 
 import asyncio
 import json
-import shutil
 from datetime import date, datetime, timezone
 from decimal import Decimal
 from pathlib import Path
@@ -62,8 +61,11 @@ def _snapshot(symbols: tuple[str, ...] = SYMBOLS) -> m52.UniverseSnapshot:
 
 @pytest.fixture()
 def ledger_path(tmp_path: Path) -> Path:
+    """The committed ledger cut back to its initialization checkpoint, so
+    months recorded later do not change where these tests start."""
     path = tmp_path / "checkpoints.json"
-    shutil.copyfile(monitor.CHECKPOINT_LEDGER_PATH, path)
+    initialization = json.loads(monitor.CHECKPOINT_LEDGER_PATH.read_text(encoding="utf-8"))[:1]
+    path.write_text(json.dumps(initialization, indent=2, sort_keys=True), encoding="utf-8")
     return path
 
 
